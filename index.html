@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tech Girls - وكالة تقنية متخصصة في برمجة التطبيقات وتصميم المواقع وحلول التسويق الرقمي" />
+  <meta name="keywords" content="برمجة تطبيقات, تصميم مواقع, تقنية, وكالة رقمية, Tech Girls" />
+  <title>Tech Girls | وكالة برمجة وتصميم احترافية</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" role="navigation" aria-label="القائمة الرئيسية">
+    <div class="container">
+      <div class="nav-inner">
+
+        <!-- Logo -->
+        <a href="#" class="nav-logo" aria-label="Tech Girls الرئيسية">
+          <div class="nav-logo-circle" aria-hidden="true">
+            <!-- Inline SVG logo matching brand identity -->
+<img src="images/img-0.png" alt="">          </div>
+          <div class="nav-logo-text">
+            <span class="brand-name">Tech Girls</span>
+            <span class="brand-sub">وكالة برمجة وتصميم</span>
+          </div>
+        </a>
+
+        <!-- Nav Links -->
+        <ul class="nav-links" role="list">
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#pricing">الأسعار</a></li>
+          <li><a href="#portfolio">أعمالنا</a></li>
+          <li><a href="#why-us">لماذا نحن</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+
+        <!-- CTA + Hamburger -->
+        <div style="display:flex;align-items:center;gap:16px;">
+          <a href="#contact" class="btn-primary nav-cta" aria-label="ابدأ مشروعك">
+            ابدأ مشروعك ✨
+          </a>
+          <button class="hamburger" aria-label="فتح القائمة" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero" id="home" aria-label="القسم الرئيسي">
+    <div class="bg-orbs" aria-hidden="true">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-grid">
+
+        <!-- Content -->
+        <div class="hero-content fade-up">
+          <div class="hero-eyebrow">
+            <span class="dot"></span>
+            وكالة تقنية نسائية متخصصة
+          </div>
+
+          <h1 class="hero-title">
+            نحوّل أفكارك إلى
+            <span class="gradient-text">تطبيقات ومواقع</span>
+            تحقق نجاحك
+          </h1>
+
+          <p class="hero-desc">
+            حلول برمجية وتصميمية متكاملة تطبيقات موبايل، مواقع ويب، وتصميم جرافيك احترافي  كل ذلك بأيدٍ نسائية متخصصة ومتميزة.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn-primary">
+              ابدأ مشروعك الآن 🚀
+            </a>
+            <a href="#portfolio" class="btn-secondary">
+              شاهد أعمالنا
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <span class="stat-num" data-count="50" data-suffix="+">0+</span>
+              <span class="stat-label">مشروع مكتمل</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="30" data-suffix="+">0+</span>
+              <span class="stat-label">عميل سعيد</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="3" data-suffix="+">0+</span>
+              <span class="stat-label">سنوات خبرة</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-num" data-count="100" data-suffix="٪">0٪</span>
+              <span class="stat-label">رضا العملاء</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Visual / Logo Showcase -->
+        <div class="hero-visual fade-up" aria-hidden="true">
+          <div class="logo-showcase">
+            <!-- Rotating rings -->
+            <div class="logo-ring-outer"></div>
+            <div class="logo-ring-inner"></div>
+
+            <!-- Center logo circle -->
+            <div class="logo-center">
+              <img src="images/img-0.png" alt="">
+            </div>
+
+            <!-- Floating icons -->
+            <div class="floating-icon fi-1" title="تصميم جرافيك">🎨</div>
+            <div class="floating-icon fi-2" title="برمجة تطبيقات">📱</div>
+            <div class="floating-icon fi-3" title="تطوير ويب">💻</div>
+            <div class="floating-icon fi-4" title="تسويق رقمي">📊</div>
+
+            <!-- Sparkles -->
+            <div class="sparkle sp-1">✦</div>
+            <div class="sparkle sp-2">✦</div>
+            <div class="sparkle sp-3">✦</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== TECH STACK SCROLL ===== -->
+  <section class="tech-stack" aria-label="التقنيات المستخدمة">
+    <div class="container">
+      <div class="tech-stack-header">
+        <p class="tech-stack-label">التقنيات التي نتقنها</p>
+      </div>
+    </div>
+    <div class="tech-scroll-wrapper">
+      <div class="tech-scroll" role="list" aria-label="قائمة التقنيات">
+        <div class="tech-item" role="listitem"><span class="tech-emoji">⚛️</span> React Native</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🍎</span> iOS Swift</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🤖</span> Android Kotlin</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🔥</span> Flutter</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">⚡</span> Node.js</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🐍</span> Python</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">☁️</span> Firebase</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🗄️</span> MySQL</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🎨</span> Figma</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🖌️</span> Illustrator</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🌐</span> WordPress</div>
+        <div class="tech-item" role="listitem"><span class="tech-emoji">🛒</span> WooCommerce</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== SERVICES SECTION ===== -->
+  <section class="services" id="services" aria-label="خدماتنا">
+    <div class="bg-orbs" aria-hidden="true">
+      <div class="orb orb-2" style="opacity:0.1;"></div>
+    </div>
+    <div class="container">
+      <div class="services-header fade-up">
+        <div class="section-badge">✨ ما نقدمه</div>
+        <h2 class="section-title">خدماتنا <span>الاحترافية</span></h2>
+        <p class="section-subtitle">نقدم مجموعة متكاملة من الحلول التقنية والإبداعية لمساعدتك في تحقيق أهدافك الرقمية</p>
+      </div>
+
+      <div class="services-grid">
+
+        <article class="service-card fade-up" aria-label="خدمة برمجة التطبيقات">
+          <div class="service-icon-wrap" aria-hidden="true">📱</div>
+          <h3 class="service-title">برمجة تطبيقات الجوال</h3>
+          <p class="service-desc">تطبيقات iOS وAndroid احترافية، مستقرة وقابلة للنشر على المتاجر، مع دعم فني مستمر بعد التسليم.</p>
+          <span class="service-tag">iOS · Android · Flutter</span>
+        </article>
+
+        <article class="service-card fade-up" aria-label="خدمة تطوير المواقع">
+          <div class="service-icon-wrap" aria-hidden="true">🌐</div>
+          <h3 class="service-title">تطوير مواقع الويب</h3>
+          <p class="service-desc">مواقع وويب سريعة وآمنة ومتجاوبة مع جميع الأجهزة، تعكس هويتك بالكامل وتحقق أهدافك التجارية.</p>
+          <span class="service-tag">React · WordPress · HTML/CSS</span>
+        </article>
+
+        <article class="service-card fade-up" aria-label="خدمة تصميم الجرافيك">
+          <div class="service-icon-wrap" aria-hidden="true">🎨</div>
+          <h3 class="service-title">تصميم الجرافيك والهوية</h3>
+          <p class="service-desc">هوية بصرية متكاملة تشمل الشعارات والمطبوعات والسوشيال ميديا بأسلوب إبداعي يميزك عن المنافسين.</p>
+          <span class="service-tag">Illustrator · Figma · Photoshop</span>
+        </article>
+
+        <article class="service-card fade-up" aria-label="خدمة التجارة الإلكترونية">
+          <div class="service-icon-wrap" aria-hidden="true">🛒</div>
+          <h3 class="service-title">متاجر إلكترونية</h3>
+          <p class="service-desc">بناء متاجر احترافية بواجهات سهلة الاستخدام ومتكاملة مع بوابات الدفع والمخزون وتتبع الطلبات.</p>
+          <span class="service-tag">WooCommerce · Shopify · مخصص</span>
+        </article>
+
+        <article class="service-card fade-up" aria-label="خدمة لوحات التحكم">
+          <div class="service-icon-wrap" aria-hidden="true">📊</div>
+          <h3 class="service-title">لوحات تحكم ودashboards</h3>
+          <p class="service-desc">أنظمة إدارة متكاملة ولوحات تحكم مخصصة تساعدك على متابعة بياناتك وقراراتك بسهولة تامة.</p>
+          <span class="service-tag">داشبورد · نظام إدارة · API</span>
+        </article>
+
+        <article class="service-card fade-up" aria-label="خدمة تعديل الأكواد">
+          <div class="service-icon-wrap" aria-hidden="true">⚙️</div>
+          <h3 class="service-title">تعديل وتطوير الأكواد</h3>
+          <p class="service-desc">تعديل أكوادك الحالية وإضافة مميزات جديدة وتحسين الأداء والجودة، مع الحفاظ على استقرار نظامك.</p>
+          <span class="service-tag">تحسين · إضافة ميزات · تصحيح أخطاء</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== PRICING SECTION ===== -->
+  <section class="pricing" id="pricing" aria-label="الأسعار">
+    <div class="container">
+      <div class="pricing-header fade-up">
+        <div class="section-badge">💰 باقاتنا</div>
+        <h2 class="section-title">أسعار <span>شفافة وواضحة</span></h2>
+        <p class="section-subtitle">اختر الباقة التي تناسب مشروعك — جميع الأسعار تشمل الدعم الفني بعد التسليم</p>
+      </div>
+
+      <div class="pricing-grid">
+
+        <!-- MVP -->
+        <article class="pricing-card fade-up" aria-label="باقة MVP">
+          <span class="pricing-icon" aria-hidden="true">🚀</span>
+          <h3 class="pricing-name">تطبيق مبدئي MVP<br>من واجهتين</h3>
+          <p class="pricing-subtitle">تطبيق بسيط لاختبار فكرتك والتحقق من جدواها قبل الاستثمار الكامل</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>واجهتان فقط</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>بدون قاعدة بيانات</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>بدون تسجيل دخول</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>تسليم سريع</span>
+            </li>
+          </ul>
+          <div class="pricing-price">
+            <span class="price-num">300</span>
+            <span class="price-currency">ريال سعودي</span>
+          </div>
+          <button class="pricing-btn pricing-btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            احجز الآن
+          </button>
+        </article>
+
+        <!-- Standard -->
+        <article class="pricing-card fade-up" aria-label="باقة التطبيق المناسب للنشر">
+          <span class="pricing-icon" aria-hidden="true">📱</span>
+          <h3 class="pricing-name">تطبيق مناسب للنشر<br>على المتاجر</h3>
+          <p class="pricing-subtitle">تطبيق متكامل وجاهز للنشر على متجر Google Play وApp Store</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>أكثر من 3 واجهات</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>بدون قاعدة بيانات</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>بدون تسجيل دخول</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>جاهز للنشر على المتاجر</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>متوافق مع سياسات المتاجر</span>
+            </li>
+          </ul>
+          <div class="pricing-price">
+            <span class="price-num">500</span>
+            <span class="price-currency">ريال سعودي</span>
+          </div>
+          <button class="pricing-btn pricing-btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            احجز الآن
+          </button>
+        </article>
+
+        <!-- Featured — Full App -->
+        <article class="pricing-card featured fade-up" aria-label="باقة التطبيق المتكامل - الأكثر اختياراً">
+          <div class="featured-badge">⭐ الأكثر كمالاً</div>
+          <span class="pricing-icon" aria-hidden="true">👑</span>
+          <h3 class="pricing-name">تطبيق للنشر على المتاجر<br>بعدد لا نهائي من الواجهات</h3>
+          <p class="pricing-subtitle">حل متكامل بدون قيود — مثالي للمشاريع الجادة والتجارية</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>واجهات غير محدودة</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>تسجيل دخول آمن</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>ربط بقاعدة البيانات</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>إنشاء موقع داشبورد عند الحاجة</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>النشر على المتاجر</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>تحسينات ومتابعة بعد النشر</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>دعم فني مستمر</span>
+            </li>
+          </ul>
+          <div class="pricing-price">
+            <span class="price-num">5,000</span>
+            <span class="price-currency">ريال سعودي</span>
+          </div>
+          <button class="pricing-btn pricing-btn-filled" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            ابدأ مشروعك الآن 🚀
+          </button>
+        </article>
+
+        <!-- Code Edit -->
+        <article class="pricing-card fade-up" aria-label="باقة تعديل الأكواد">
+          <span class="pricing-icon" aria-hidden="true">⚙️</span>
+          <h3 class="pricing-name">تعديل على أكواد جاهزة<br>وتطويرها</h3>
+          <p class="pricing-subtitle">تعديل وتطوير الأكواد الجاهزة لتناسب فكرتك وإضافة المميزات اللازمة</p>
+          <ul class="pricing-features">
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>تعديل الأكواد حسب المتطلبات</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>إضافة مميزات جديدة</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>تحسين الأداء والجودة</span>
+            </li>
+            <li class="pricing-feature">
+              <span class="check" aria-hidden="true">✔</span>
+              <span>النشر على المتاجر</span>
+            </li>
+          </ul>
+          <div class="pricing-price">
+            <span class="price-num">1,000 – 2,000</span>
+            <span class="price-currency">ريال سعودي</span>
+            <span class="price-note">حسب حجم وتعقيد الأكواد</span>
+          </div>
+          <button class="pricing-btn pricing-btn-outline" onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">
+            احجز الآن
+          </button>
+        </article>
+
+      </div>
+
+      <!-- Trust pillars below pricing -->
+      <div style="margin-top:60px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.07);border-radius:18px;padding:36px 28px;">
+        <h3 style="text-align:center;font-size:1.1rem;font-weight:800;margin-bottom:32px;">جميع التطبيقات تتبع نهج</h3>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:24px;">
+          <div style="text-align:center;">
+            <div style="font-size:2rem;margin-bottom:10px;">🛡️</div>
+            <div style="font-size:0.9rem;font-weight:700;color:#c084fc;margin-bottom:6px;">الثبات والاستقرار</div>
+            <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);line-height:1.7;">كود نظيف ومعمارية قوية تضمن استقرار التطبيق</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:2rem;margin-bottom:10px;">📈</div>
+            <div style="font-size:0.9rem;font-weight:700;color:#c084fc;margin-bottom:6px;">التوسع في المستقبل</div>
+            <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);line-height:1.7;">بنية قابلة للتطوير لدعم النمو والتوسع</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:2rem;margin-bottom:10px;">🔒</div>
+            <div style="font-size:0.9rem;font-weight:700;color:#c084fc;margin-bottom:6px;">حماية قواعد البيانات</div>
+            <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);line-height:1.7;">أعلى معايير الأمان لحماية بياناتك ومستخدميك</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="font-size:2rem;margin-bottom:10px;">✅</div>
+            <div style="font-size:0.9rem;font-weight:700;color:#c084fc;margin-bottom:6px;">جودة عالية</div>
+            <div style="font-size:0.8rem;color:rgba(255,255,255,0.7);line-height:1.7;">اختبار شامل وضمان جودة قبل التسليم والنشر</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== PORTFOLIO SECTION ===== -->
+  <section class="portfolio" id="portfolio" aria-label="أعمالنا">
+    <div class="container">
+      <div class="portfolio-header fade-up">
+        <div class="section-badge">🖼️ أعمالنا</div>
+        <h2 class="section-title">مشاريع <span>نفخر بها</span></h2>
+        <p class="section-subtitle">نماذج من أعمالنا المتنوعة في البرمجة والتصميم</p>
+      </div>
+
+      <div class="portfolio-grid">
+
+        <div class="portfolio-item fade-up" role="img" aria-label="مشروع تطبيق التجارة الإلكترونية">
+          <div class="portfolio-mock mock-1">
+            <div class="portfolio-mock-bg"></div>
+            <div class="portfolio-mock-content">
+              <div style="font-size:3rem;margin-bottom:12px;">🛒</div>
+              <div class="portfolio-mock-title">تطبيق تجارة إلكترونية</div>
+              <div class="portfolio-mock-sub">متجر متكامل مع نظام دفع</div>
+            </div>
+          </div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-overlay-text">📱 React Native · Firebase</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item fade-up" role="img" aria-label="تطبيق حجز مواعيد">
+          <div class="portfolio-mock mock-2">
+            <div class="portfolio-mock-bg"></div>
+            <div class="portfolio-mock-content">
+              <div style="font-size:2.5rem;margin-bottom:10px;">📅</div>
+              <div class="portfolio-mock-title">تطبيق حجز مواعيد</div>
+              <div class="portfolio-mock-sub">صالون تجميل — نظام احترافي</div>
+            </div>
+          </div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-overlay-text">📱 Flutter · MySQL</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item fade-up" role="img" aria-label="موقع شركة عقارية">
+          <div class="portfolio-mock mock-3">
+            <div class="portfolio-mock-bg"></div>
+            <div class="portfolio-mock-content">
+              <div style="font-size:2.5rem;margin-bottom:10px;">🏠</div>
+              <div class="portfolio-mock-title">موقع شركة عقارية</div>
+              <div class="portfolio-mock-sub">عرض عقارات + داشبورد إدارة</div>
+            </div>
+          </div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-overlay-text">🌐 React · Node.js</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item fade-up" role="img" aria-label="تطبيق توصيل طلبات">
+          <div class="portfolio-mock mock-4">
+            <div class="portfolio-mock-bg"></div>
+            <div class="portfolio-mock-content">
+              <div style="font-size:2.5rem;margin-bottom:10px;">🛵</div>
+              <div class="portfolio-mock-title">تطبيق توصيل طلبات</div>
+              <div class="portfolio-mock-sub">تتبع مباشر + خرائط</div>
+            </div>
+          </div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-overlay-text">📱 React Native · Maps API</span>
+          </div>
+        </div>
+
+        <div class="portfolio-item fade-up" role="img" aria-label="هوية بصرية متكاملة">
+          <div class="portfolio-mock mock-5">
+            <div class="portfolio-mock-bg"></div>
+            <div class="portfolio-mock-content">
+              <div style="font-size:2.5rem;margin-bottom:10px;">🎨</div>
+              <div class="portfolio-mock-title">هوية بصرية متكاملة</div>
+              <div class="portfolio-mock-sub">شعار + مطبوعات + سوشيال</div>
+            </div>
+          </div>
+          <div class="portfolio-overlay">
+            <span class="portfolio-overlay-text">🖌️ Illustrator · Figma</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div style="text-align:center;margin-top:40px;" class="fade-up">
+        <a href="#contact" class="btn-secondary">
+          هل لديك مشروع مشابه؟ تحدث إلينا →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== WHY US SECTION ===== -->
+  <section class="why-us" id="why-us" aria-label="لماذا تختار Tech Girls">
+    <div class="container">
+      <div class="why-us-header fade-up">
+        <div class="section-badge">💜 لماذا نحن</div>
+        <h2 class="section-title">ما يجعل <span>Tech Girls</span> مختلفة</h2>
+        <p class="section-subtitle">نجمع بين الكفاءة التقنية والحس الإبداعي لنقدم لك أفضل النتائج</p>
+      </div>
+
+      <div class="pillars-grid">
+
+        <div class="pillar-card fade-up" role="article" aria-label="جودة احترافية">
+          <span class="pillar-icon" aria-hidden="true">🏆</span>
+          <h3 class="pillar-title">جودة احترافية</h3>
+          <p class="pillar-desc">كل مشروع يمر بمراحل مراجعة دقيقة لضمان أعلى معايير الجودة قبل التسليم.</p>
+        </div>
+
+        <div class="pillar-card fade-up" role="article" aria-label="تسليم في الوقت المحدد">
+          <span class="pillar-icon" aria-hidden="true">⏰</span>
+          <h3 class="pillar-title">تسليم في الموعد</h3>
+          <p class="pillar-desc">نلتزم بالجداول الزمنية المتفق عليها ونبقيك على اطلاع دائم بكل مراحل المشروع.</p>
+        </div>
+
+        <div class="pillar-card fade-up" role="article" aria-label="دعم ما بعد التسليم">
+          <span class="pillar-icon" aria-hidden="true">🛡️</span>
+          <h3 class="pillar-title">دعم ما بعد التسليم</h3>
+          <p class="pillar-desc">لا تنتهي علاقتنا عند التسليم — نوفر دعماً فنياً مستمراً لضمان استقرار منتجك.</p>
+        </div>
+
+        <div class="pillar-card fade-up" role="article" aria-label="أسعار تنافسية">
+          <span class="pillar-icon" aria-hidden="true">💎</span>
+          <h3 class="pillar-title">أسعار تنافسية</h3>
+          <p class="pillar-desc">جودة عالية بأسعار عادلة وشفافة — لا رسوم مخفية ولا مفاجآت في نهاية المشروع.</p>
+        </div>
+
+        <div class="pillar-card fade-up" role="article" aria-label="تواصل مستمر">
+          <span class="pillar-icon" aria-hidden="true">💬</span>
+          <h3 class="pillar-title">تواصل مستمر</h3>
+          <p class="pillar-desc">نتواصل معك أولاً بأول ونستمع لرأيك في كل خطوة لنضمن أن النتيجة تتجاوز توقعاتك.</p>
+        </div>
+
+        <div class="pillar-card fade-up" role="article" aria-label="تخصص نسائي">
+          <span class="pillar-icon" aria-hidden="true">👩‍💻</span>
+          <h3 class="pillar-title">خبرة نسائية متخصصة</h3>
+          <p class="pillar-desc">فريق نسائي محترف يفهم احتياجات السوق المحلي ويقدم حلولاً مبتكرة ومناسبة لثقافتنا.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <div class="divider"></div>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section class="contact" id="contact" aria-label="تواصل معنا">
+    <div class="bg-orbs" aria-hidden="true">
+      <div class="orb orb-1" style="opacity:0.1;"></div>
+    </div>
+    <div class="container">
+      <div style="text-align:center;margin-bottom:60px;" class="fade-up">
+        <div class="section-badge">📩 تواصل معنا</div>
+        <h2 class="section-title">جاهزون لتحويل <span>فكرتك لواقع</span></h2>
+      </div>
+
+      <div class="contact-inner">
+
+        <!-- Contact Info -->
+        <div class="contact-info fade-up">
+          <p class="section-subtitle">
+            أخبرنا عن مشروعك وسنرد عليك خلال 24 ساعة بعرض سعر تفصيلي مجاني. نحن هنا لمساعدتك في كل خطوة.
+          </p>
+          <div class="contact-methods">
+            <a href="https://wa.me/966500000000" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="تواصل عبر واتساب">
+              <div class="cm-icon" aria-hidden="true">💬</div>
+              <div class="cm-text">
+                <div class="cm-label">واتساب</div>
+                <div class="cm-value">تواصل مباشر الآن</div>
+              </div>
+            </a>
+            <a href="mailto:info@techgirls.sa" class="contact-method" aria-label="راسلنا عبر البريد الإلكتروني">
+              <div class="cm-icon" aria-hidden="true">📧</div>
+              <div class="cm-text">
+                <div class="cm-label">البريد الإلكتروني</div>
+                <div class="cm-value">info@techgirls.sa</div>
+              </div>
+            </a>
+            <a href="https://instagram.com/techgirls" class="contact-method" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على إنستغرام">
+              <div class="cm-icon" aria-hidden="true">📸</div>
+              <div class="cm-text">
+                <div class="cm-label">إنستغرام</div>
+                <div class="cm-value">@techgirls</div>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap fade-up">
+          <h3>أرسل لنا تفاصيل مشروعك</h3>
+          <form class="contact-form" novalidate aria-label="نموذج التواصل">
+            <div class="form-group">
+              <label for="name">الاسم الكامل</label>
+              <input type="text" id="name" name="name" placeholder="ما اسمك الكريم؟" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="phone">رقم الجوال</label>
+              <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx" required autocomplete="tel" />
+            </div>
+            <div class="form-group">
+              <label for="service">نوع الخدمة</label>
+              <select id="service" name="service" required>
+                <option value="" disabled selected>اختر الخدمة المطلوبة</option>
+                <option value="app">برمجة تطبيق جوال</option>
+                <option value="web">تطوير موقع ويب</option>
+                <option value="store">متجر إلكتروني</option>
+                <option value="design">تصميم جرافيك وهوية</option>
+                <option value="edit">تعديل أكواد جاهزة</option>
+                <option value="other">أخرى</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="details">تفاصيل المشروع</label>
+              <textarea id="details" name="details" rows="4" placeholder="اشرح لنا فكرة مشروعك باختصار..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit">
+              إرسال الطلب 🚀
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand -->
+        <div class="footer-brand fade-up">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:4px;">
+            <div style="width:42px;height:42px;border-radius:50%;background:white;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 0 16px rgba(233,30,140,0.35);">
+              <svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg" style="width:36px;height:36px;">
+                <defs>
+                  <linearGradient id="f-g1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#7c3aed"/>
+                    <stop offset="100%" stop-color="#e91e8c"/>
+                  </linearGradient>
+                </defs>
+                <rect x="8" y="18" width="22" height="5" rx="2" fill="#4c1d95"/>
+                <rect x="16" y="23" width="6" height="22" rx="2" fill="#4c1d95"/>
+                <rect x="26" y="18" width="18" height="5" rx="2" fill="#6b21a8"/>
+                <rect x="31" y="23" width="6" height="18" rx="2" fill="#6b21a8"/>
+                <path d="M55 20 A18 18 0 1 0 55 60" stroke="url(#f-g1)" stroke-width="5" fill="none" stroke-linecap="round"/>
+                <ellipse cx="46" cy="38" rx="9" ry="11" fill="url(#f-g1)" opacity="0.85"/>
+                <path d="M18 12 L19.5 15 L23 16 L19.5 17 L18 20 L16.5 17 L13 16 L16.5 15 Z" fill="#e91e8c"/>
+              </svg>
+            </div>
+            <span style="font-size:1.2rem;font-weight:900;background:linear-gradient(135deg,#7c3aed,#e91e8c);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;">Tech Girls</span>
+          </div>
+          <p class="brand-desc">
+            وكالة تقنية نسائية متخصصة في برمجة التطبيقات وتطوير المواقع وتصميم الهوية البصرية. نحوّل أفكارك إلى واقع رقمي يتميز.
+          </p>
+          <div class="footer-socials">
+            <a href="https://wa.me/966500000000" class="social-btn" aria-label="واتساب" target="_blank" rel="noopener noreferrer">💬</a>
+            <a href="https://instagram.com/techgirls" class="social-btn" aria-label="إنستغرام" target="_blank" rel="noopener noreferrer">📸</a>
+            <a href="https://twitter.com/techgirls" class="social-btn" aria-label="تويتر X" target="_blank" rel="noopener noreferrer">𝕏</a>
+            <a href="mailto:info@techgirls.sa" class="social-btn" aria-label="البريد الإلكتروني">📧</a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-col fade-up">
+          <h4>خدماتنا</h4>
+          <ul>
+            <li><a href="#services">برمجة تطبيقات الجوال</a></li>
+            <li><a href="#services">تطوير مواقع الويب</a></li>
+            <li><a href="#services">تصميم الجرافيك والهوية</a></li>
+            <li><a href="#services">متاجر إلكترونية</a></li>
+            <li><a href="#services">لوحات تحكم</a></li>
+          </ul>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col fade-up">
+          <h4>روابط سريعة</h4>
+          <ul>
+            <li><a href="#home">الرئيسية</a></li>
+            <li><a href="#pricing">الأسعار</a></li>
+            <li><a href="#portfolio">أعمالنا</a></li>
+            <li><a href="#why-us">لماذا نحن</a></li>
+            <li><a href="#contact">تواصل معنا</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 <span>Tech Girls</span>. جميع الحقوق محفوظة.</p>
+        <p style="font-size:0.8rem;color:rgba(255,255,255,0.3);">صُنع بـ 💜 من  tashfeer</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== WHATSAPP FLOAT ===== -->
+  <a href="https://wa.me/966500000000"
+     class="whatsapp-float"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="تواصل معنا عبر واتساب">
+    💬
+  </a>
+
+  <!-- ===== SCROLL TO TOP ===== -->
+  <button class="scroll-top" aria-label="العودة إلى الأعلى">↑</button>
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+
+</body>
+</html>
